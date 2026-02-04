@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data (do not upload datasets)
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# Models / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+logs/
